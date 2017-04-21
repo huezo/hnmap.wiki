@@ -30,6 +30,7 @@ Y Abajo entre paracentesis () Sus Nombres
 
 
 **Nmap scan report for 192.168.1.6**
+
 **Host is up.**
 
 
