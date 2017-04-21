@@ -24,12 +24,16 @@ Y Abajo entre paracentesis () Sus Nombres
 192.168.1.3
 (D-Link International)
 
+
 ===================================
+
 
 Nmap scan report for 192.168.1.6
 Host is up.
 
+
 ==================================
+
 en el caso de este Ultimo corresponde a la IP que usa en este momento
 tu computadora
 
