@@ -33,4 +33,5 @@ Host is up.
 en el caso de este Ultimo corresponde a la IP que usa en este momento
 tu computadora
 
-![https://raw.githubusercontent.com/huezo/hnmap/master/Pantallazo-2017-04-20%2022-33-50.png](https://raw.githubusercontent.com/huezo/hnmap/master/Pantallazo-2017-04-20%2022-33-50.png)
+
+![ip](https://cloud.githubusercontent.com/assets/15940634/25263058/1ee100fe-261a-11e7-9672-74f5944ea221.png)
