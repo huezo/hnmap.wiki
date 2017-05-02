@@ -23,10 +23,12 @@ para que  puedas ejecutarse como
  Los usuarios normales (Usuario No root )no tienen este acceso por razones de seguridad en GNU/Linux
 
 ```
+$su
+
 #  ln -s /sbin/ifconfig /usr/bin/ifconfig
 
 
-  $ ifconfig
+$ ifconfig
 
 
 # ln -s /sbin/route /usr/bin/route
