@@ -11,6 +11,17 @@ $ su
 
 # groups $USER
 ```
+$USER ,Tiene que ser igual al usuario , el cual desea que tenga 
+permisos de administrador , es decir pueda ejecutar acciones con `sudo`
+
+saber el usuario acual
+
+```
+$ echo $USER
+
+```
+
+
 "ahora podras usar sudo"
 
 
@@ -28,7 +39,7 @@ $ su
 #  ln -s /sbin/ifconfig /usr/bin/ifconfig
 
 
-  $ ifconfig
+$ ifconfig
 
 
 # ln -s /sbin/route /usr/bin/route
